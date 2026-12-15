@@ -2,7 +2,6 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-  <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PlayPrintPlay — Money, but make it play</title>
 <meta name="description" content="Keepsake books grandparents fill with love, a storybook where your child is the hero, and simple money tools that feel like play. Start free.">
@@ -38,7 +37,7 @@
   .hero .fine{font-size:.85rem;color:var(--muted);margin-top:12px}
   .herobook{margin:30px auto 0;max-width:430px;transform:rotate(-3deg);transition:transform .3s}
   .herobook:hover{transform:rotate(0deg) scale(1.02)}
-  .herobook img{width:100%;border-radius:18px;box-shadow:0 18px 40px rgba(60,30,60,.22);display:block}
+  .herobook img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:18px;box-shadow:0 18px 40px rgba(60,30,60,.22);display:block}
   .herobook figcaption{font-size:.9rem;color:var(--muted);margin-top:10px;font-weight:600}
   /* PATHS */
   .paths{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:44px 0 8px}
@@ -83,7 +82,7 @@
   .story{display:grid;grid-template-columns:1.05fr 1fr;gap:26px;align-items:center;background:var(--card);border:3px solid var(--line);border-radius:26px;padding:22px;margin-bottom:20px;box-shadow:0 10px 30px rgba(60,30,60,.06)}
   .story.flip{grid-template-columns:1fr 1.05fr}
   .story.flip .simg{order:2}
-  .simg img{width:100%;border-radius:16px;display:block;transition:transform .3s}
+  .simg img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:16px;display:block;transition:transform .3s}
   .story:hover .simg img{transform:scale(1.02) rotate(-.5deg)}
   .story h3{font-size:1.55rem;font-weight:900;margin:0 0 8px;line-height:1.15}
   .story p{color:var(--muted);margin:0 0 14px;font-size:1rem}
@@ -94,7 +93,7 @@
   .duo3{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
   .mini{background:var(--card);border:3px solid var(--line);border-radius:22px;padding:16px;transition:transform .18s}
   .mini:hover{transform:translateY(-5px) rotate(-.5deg)}
-  .mini img{width:100%;border-radius:14px;display:block;margin-bottom:12px}
+  .mini img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:14px;display:block;margin-bottom:12px}
   .mini h3{margin:0 0 5px;font-size:1.12rem;font-weight:900}
   .mini p{margin:0 0 12px;color:var(--muted);font-size:.93rem}
   .mini .meta{display:flex;justify-content:space-between;align-items:center;gap:8px}
@@ -114,7 +113,7 @@
   .joy b{color:var(--ink)}
   footer{margin-top:34px;padding-top:18px;border-top:2px solid var(--line);font-size:.88rem;color:var(--muted);text-align:center}
   footer a{color:var(--teal);font-weight:700}
-  @media (max-width:680px){.story,.story.flip{grid-template-columns:1fr}.story.flip .simg{order:0}.c3,.c4{display:none}.weekgrid{grid-template-columns:repeat(9,1fr)}}
+  @media (max-width:680px){.story,.story.flip{grid-template-columns:1fr}.story.flip .simg{order:0}.c3,.c4{display:none}.weekgrid{grid-template-columns:repeat(9,1fr)}.herobook{max-width:320px}.simg{max-width:340px;margin:0 auto;width:100%}.mini img{max-width:340px;margin-left:auto;margin-right:auto}}
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -133,7 +132,7 @@
   <a class="btn" href="free.html">Start free</a>
   <p class="fine">Free PDF · launches 4 January · subscribers get it first</p>
   <figure class="herobook">
-    <img src="img/hero-book.jpg" alt="Personalized children's storybook cover — a child hero with a treasure jar of coins" width="1100" height="1100">
+    <img src="img/hero-book.jpg?v=2" alt="Personalized children's storybook cover — a child hero with a treasure jar of coins" width="1100" height="1100">
     <figcaption>Your child. Their name. Their treasure jar.</figcaption>
   </figure>
 </section>
@@ -171,7 +170,7 @@
   <p class="lede">Gifts get forgotten. Handwriting doesn't.</p>
 
   <article class="story reveal">
-    <div class="simg"><img src="img/grandma.jpg" alt="Grandma's Keepsake Book cover with a smiling grandma and her grandchild" width="1100" height="1100" loading="lazy"></div>
+    <div class="simg"><img src="img/grandma.jpg?v=2" alt="Grandma's Keepsake Book cover with a smiling grandma and her grandchild" width="1100" height="1100" loading="lazy"></div>
     <div>
       <span class="salebadge">25% off until Dec 22</span>
       <h3>Grandma's Keepsake Book</h3>
@@ -182,21 +181,23 @@
   </article>
 
   <article class="story flip reveal">
-    <div class="simg"><img src="img/grandpa.jpg" alt="Grandpa's Keepsake Book cover with a smiling grandpa and his grandchild" width="1100" height="1100" loading="lazy"></div>
+    <div class="simg"><img src="img/grandpa.jpg?v=2" alt="Grandpa's Keepsake Book cover with a smiling grandpa and his grandchild" width="1100" height="1100" loading="lazy"></div>
     <div>
       <span class="salebadge">25% off until Dec 22</span>
       <h3>Grandpa's Keepsake Book</h3>
       <p>He's been promoted to Grandpa. His jokes, his story, his letters — and a time capsule his grandchild opens at eighteen.</p>
+      <p><b>Order by Dec 22</b> and his finished book is sent to you by Dec 24. A printable gift card arrives instantly, so the gift is never late.</p>
       <div class="meta"><a class="btn" href="https://www.etsy.com/listing/4640076047">Make Grandpa's book</a><span class="priceq"><b>US$14.25</b> <s>US$19</s> · 33 pages</span></div>
     </div>
   </article>
 
   <article class="story reveal">
-    <div class="simg"><img src="img/duo.jpg" alt="Grandma and Grandpa keepsake books together as a matching pair" width="1100" height="1100" loading="lazy"></div>
+    <div class="simg"><img src="img/duo.jpg?v=2" alt="Grandma and Grandpa keepsake books together as a matching pair" width="1100" height="1100" loading="lazy"></div>
     <div>
-      <span class="salebadge">25% off until Dec 22 · save US$6</span>
+      <span class="salebadge">25% off until Dec 22</span>
       <h3>Both of them, together</h3>
       <p>Two books, twelve letters, two time capsules. Made as a pair — because that's how they come.</p>
+      <p><b>Order by Dec 22</b> and both finished books are sent to you by Dec 24. Printable gift cards arrive instantly, so the gift is never late.</p>
       <div class="meta"><a class="btn" href="https://www.etsy.com/listing/4640074824">Make the duo</a><span class="priceq"><b>US$24.00</b> <s>US$32</s> · 66 pages</span></div>
     </div>
   </article>
@@ -209,7 +210,7 @@
   <p class="lede">50 cents a day. A jar that fills. A red kite at the end.</p>
 
   <article class="story reveal">
-    <div class="simg"><img src="img/hero-book.jpg" alt="Personalized storybook cover showing the child hero and the treasure jar" width="1100" height="1100" loading="lazy"></div>
+    <div class="simg"><img src="img/hero-book.jpg?v=2" alt="Personalized storybook cover showing the child hero and the treasure jar" width="1100" height="1100" loading="lazy"></div>
     <div>
       <h3>The Treasure Jar Storybook</h3>
       <p>Their name, their age, their hero look — a story, 8 adventure pages, a hero certificate. Newborn to 10.</p>
@@ -219,13 +220,13 @@
 
   <div class="duo3">
     <article class="mini reveal">
-      <img src="img/kids.jpg" alt="Kids Money Kit cover with jars, trackers and money games" width="1100" height="1100" loading="lazy">
+      <img src="img/kids.jpg?v=2" alt="Kids Money Kit cover with jars, trackers and money games" width="1100" height="1100" loading="lazy">
       <h3>Money games that stick</h3>
       <p>Allowance tracker, needs-vs-wants game, and a 30-day challenge: 50c a day becomes $15. Ages 7–12.</p>
       <div class="meta"><a class="btn teal small" href="https://www.etsy.com/listing/4631892120">See it on Etsy</a><span class="priceq"><b>US$5</b></span></div>
     </article>
     <article class="mini reveal">
-      <img src="img/jingles.jpg" alt="Jingles Jar Kit with printable jar labels and gold star stickers" width="1100" height="1100" loading="lazy">
+      <img src="img/jingles.jpg?v=2" alt="Jingles Jar Kit with printable jar labels and gold star stickers" width="1100" height="1100" loading="lazy">
       <h3>Build the jar at home</h3>
       <p>The treasure jar from the story, for real: labels, Save/Spend/Share pockets and gold stars for every coin saved.</p>
       <div class="meta"><a class="btn teal small" href="https://www.etsy.com/listing/4632716597">See it on Etsy</a><span class="priceq"><b>US$5</b></span></div>
@@ -239,7 +240,7 @@
   <p class="lede">Print a page. Five minutes. Fridge. Done.</p>
 
   <article class="story reveal">
-    <div class="simg"><img src="img/bundle.jpg" alt="2027 Money Reset Bundle cover — budget tracker, savings challenge and debt payoff pages" width="1100" height="1100" loading="lazy"></div>
+    <div class="simg"><img src="img/bundle.jpg?v=2" alt="2027 Money Reset Bundle cover — budget tracker, savings challenge and debt payoff pages" width="1100" height="1100" loading="lazy"></div>
     <div>
       <h3>Start January sorted</h3>
       <p>Budget it, save it, clear it. All three tools, one download.</p>
@@ -248,11 +249,11 @@
   </article>
 
   <div class="duo3">
-    <article class="mini reveal"><img src="img/tracker.jpg" alt="Monthly Budget Tracker one-page cover" width="1100" height="1100" loading="lazy"><h3>See your month on one page</h3><p>Income, bills, spending, savings — side by side. Five minutes a month.</p><div class="meta"><a class="btn teal small" href="https://www.etsy.com/listing/4626268040">See it</a><span class="priceq"><b>US$9</b></span></div></article>
-    <article class="mini reveal"><img src="img/challenge52.jpg" alt="52-Week Savings Challenge cover with check-box grid" width="1100" height="1100" loading="lazy"><h3>$1,378, one week at a time</h3><p>The game you just played above — forward and reverse grids, totals done for you.</p><div class="meta"><a class="btn teal small" href="https://www.etsy.com/listing/4626504356">See it</a><span class="priceq"><b>US$7</b></span></div></article>
-    <article class="mini reveal"><img src="img/debt.jpg" alt="Debt Payoff Tracker cover using the snowball method" width="1100" height="1100" loading="lazy"><h3>Watch debts fall, smallest first</h3><p>The snowball method, made simple. Your debt-free date gets closer every month.</p><div class="meta"><a class="btn teal small" href="https://www.etsy.com/listing/4626568282">See it</a><span class="priceq"><b>US$7</b></span></div></article>
-    <article class="mini reveal"><img src="img/paycheck.jpg" alt="Paycheck Budget Planner cover for budgeting by payday" width="1100" height="1100" loading="lazy"><h3>Budget by payday</h3><p>Weekly, biweekly or twice a month — every dollar gets a job before payday.</p><div class="meta"><a class="btn teal small" href="https://www.etsy.com/listing/4626602509">See it</a><span class="priceq"><b>US$7</b></span></div></article>
-    <article class="mini reveal"><img src="img/sinking.jpg" alt="Sinking Funds Tracker cover for saving toward big bills" width="1100" height="1100" loading="lazy"><h3>No more surprise bills</h3><p>Christmas, insurance, car repairs — 8 little funds growing quietly all year.</p><div class="meta"><a class="btn teal small" href="https://www.etsy.com/listing/4626619532">See it</a><span class="priceq"><b>US$7</b></span></div></article>
+    <article class="mini reveal"><img src="img/tracker.jpg?v=2" alt="Monthly Budget Tracker one-page cover" width="1100" height="1100" loading="lazy"><h3>See your month on one page</h3><p>Income, bills, spending, savings — side by side. Five minutes a month.</p><div class="meta"><a class="btn teal small" href="https://www.etsy.com/listing/4626268040">See it</a><span class="priceq"><b>US$9</b></span></div></article>
+    <article class="mini reveal"><img src="img/challenge52.jpg?v=2" alt="52-Week Savings Challenge cover with check-box grid" width="1100" height="1100" loading="lazy"><h3>$1,378, one week at a time</h3><p>The game you just played above — forward and reverse grids, totals done for you.</p><div class="meta"><a class="btn teal small" href="https://www.etsy.com/listing/4626504356">See it</a><span class="priceq"><b>US$7</b></span></div></article>
+    <article class="mini reveal"><img src="img/debt.jpg?v=2" alt="Debt Payoff Tracker cover using the snowball method" width="1100" height="1100" loading="lazy"><h3>Watch debts fall, smallest first</h3><p>The snowball method, made simple. Your debt-free date gets closer every month.</p><div class="meta"><a class="btn teal small" href="https://www.etsy.com/listing/4626568282">See it</a><span class="priceq"><b>US$7</b></span></div></article>
+    <article class="mini reveal"><img src="img/paycheck.jpg?v=2" alt="Paycheck Budget Planner cover for budgeting by payday" width="1100" height="1100" loading="lazy"><h3>Budget by payday</h3><p>Weekly, biweekly or twice a month — every dollar gets a job before payday.</p><div class="meta"><a class="btn teal small" href="https://www.etsy.com/listing/4626602509">See it</a><span class="priceq"><b>US$7</b></span></div></article>
+    <article class="mini reveal"><img src="img/sinking.jpg?v=2" alt="Sinking Funds Tracker cover for saving toward big bills" width="1100" height="1100" loading="lazy"><h3>No more surprise bills</h3><p>Christmas, insurance, car repairs — 8 little funds growing quietly all year.</p><div class="meta"><a class="btn teal small" href="https://www.etsy.com/listing/4626619532">See it</a><span class="priceq"><b>US$7</b></span></div></article>
   </div>
 </section>
 
@@ -271,7 +272,7 @@
 
 <section class="faq">
   <h2 style="font-size:1.5rem">Quick questions</h2>
-  <details><summary>How do I get my printable?</summary><p>Instant tools download at checkout. Personalized books: cover picture first, finished book within 2 working days. All PDFs — nothing posted.</p></details>
+  <details><summary>How do I get my printable?</summary><p>Instant tools download at checkout. Personalized books: we confirm your choices first, and your finished book is sent within 2 working days. Keepsake books also get a cover picture to check before we finish. All PDFs — nothing posted.</p></details>
   <details><summary>What if I type a name wrong?</summary><p>We check with you first, and our mistakes are fixed free. Names print exactly as typed.</p></details>
   <details><summary>Paper size?</summary><p>US Letter and A4 included. Print at 100% (actual size).</p></details>
   <details><summary>Is the starter really free?</summary><p>Yes. <a href="free.html">Join the list</a> and it lands in your inbox on 4 January, with a 15% welcome code.</p></details>
